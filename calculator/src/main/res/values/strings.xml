@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="first_number">Первое число</string>
+    <string name="second_number">Второе число</string>
+    <string name="add" translatable="false">+</string>
+    <string name="subtract" translatable="false">−</string>
+    <string name="multiply" translatable="false">×</string>
+    <string name="divide" translatable="false">÷</string>
+    <string name="input_error" translatable="false">Input Error</string>
+    <string name="div_by_zero" translatable="false">Div by zero</string>
+</resources>

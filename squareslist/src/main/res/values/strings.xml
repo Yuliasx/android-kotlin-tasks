@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Список квадратов</string>
+    <string name="count">Количество чисел: %1$d</string>
+</resources>
